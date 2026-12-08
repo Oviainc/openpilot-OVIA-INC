@@ -42,11 +42,11 @@ Upstream ships no translated README editions in this repository, so the French a
 
 ### OVIA en français
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. openpilot figure sur l'étagère infrastructure de notre collection comme un siège de recherche en robotique et en aide à la conduite : un système d'exploitation ouvert qui améliore l'aide à la conduite de plus de 300 voitures prises en charge. Nous évaluons la forme du système, la discipline de sécurité et de test, ainsi que la prise de décision en temps réel, à titre de référence seulement.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. openpilot figure sur l'étagère infrastructure de notre collection comme un siège de recherche en robotique et en aide à la conduite : un système d'exploitation ouvert qui améliore l'aide à la conduite de plus de 300 voitures prises en charge. Nous évaluons la forme du système, la discipline de sécurité et de test, ainsi que la prise de décision en temps réel, à titre de référence seulement.
 
 ### OVIA en español
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. openpilot está en el estante de infraestructura de nuestra colección como un puesto de investigación en robótica y asistencia al conductor: un sistema operativo abierto que mejora la asistencia al conductor en más de 300 coches compatibles. Evaluamos la forma del sistema, la disciplina de seguridad y de pruebas, y la toma de decisiones en tiempo real, solo como referencia.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. openpilot está en el estante de infraestructura de nuestra colección como un puesto de investigación en robótica y asistencia al conductor: un sistema operativo abierto que mejora la asistencia al conductor en más de 300 coches compatibles. Evaluamos la forma del sistema, la disciplina de seguridad y de pruebas, y la toma de decisiones en tiempo real, solo como referencia.
 
 ## Modifications by Ovia Inc
 
